@@ -1,0 +1,17 @@
+.two{
+    
+    padding: 10px;
+    margin: 5px;
+}
+body{
+    background: linear-gradient(135deg, #6b717b, #29517e);
+}
+.one a{
+    color: whitesmoke;
+}
+b{
+    font-size: 20px;
+}
+pre{
+    gap: 50px 50px;
+}
